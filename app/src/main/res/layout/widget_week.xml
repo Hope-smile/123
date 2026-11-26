@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/glass" android:orientation="vertical" android:padding="14dp">
+  <TextView android:id="@+id/w0" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical|start" android:textColor="#eef2ff" android:textSize="12sp" android:maxLines="2"/>
+  <TextView android:id="@+id/w1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical|start" android:textColor="#eef2ff" android:textSize="12sp" android:maxLines="2"/>
+  <TextView android:id="@+id/w2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical|start" android:textColor="#eef2ff" android:textSize="12sp" android:maxLines="2"/>
+  <TextView android:id="@+id/w3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical|start" android:textColor="#eef2ff" android:textSize="12sp" android:maxLines="2"/>
+  <TextView android:id="@+id/w4" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical|start" android:textColor="#eef2ff" android:textSize="12sp" android:maxLines="2"/>
+  <TextView android:id="@+id/w5" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical|start" android:textColor="#eef2ff" android:textSize="12sp" android:maxLines="2"/>
+  <TextView android:id="@+id/w6" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical|start" android:textColor="#eef2ff" android:textSize="12sp" android:maxLines="2"/>
+</LinearLayout>
